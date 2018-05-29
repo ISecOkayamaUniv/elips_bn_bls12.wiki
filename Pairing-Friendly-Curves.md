@@ -1,12 +1,11 @@
 This documet is based on paprameter proposed in http://eprint.iacr.org/2017/334
 For finding the parameter please refer to toxonomy [paper](http://theory.stanford.edu/~dfreeman/papers/taxonomy.pdf). 
 
-<a href="https://www.codecogs.com/eqnedit.php?latex=u=2^{114}&plus;2^{101}-2^{14}-1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?u=2^{114}&plus;2^{101}-2^{14}-1" title="u=2^{114}+2^{101}-2^{14}-1" /></a>
 
 # 128-bit Security Level
 |                        | BN-curve                           | BLS12                                                  | KSS16                                                                      |
 | ---------------------- | ---------------------------------- | ------------------------------------------------------ | -------------------------------------------------------------------------- |
-| Mother parameter       | $u=2^{114}+2^{101}-2^{14}-1$     | $u=-2^{77}+2^{50}+2^{33}$ $u=-2^{77}-2^{59}+2^{9}$|$u=-2^{34}+2^{27}-2^{23}+2^{20}-2^{11}+1$ $u = 2^{35}-2^{32}-2^{18}+2^{8}+1$ |
+| Mother parameter       | <a href="https://www.codecogs.com/eqnedit.php?latex=u=2^{114}&plus;2^{101}-2^{14}-1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?u=2^{114}&plus;2^{101}-2^{14}-1" title="u=2^{114}+2^{101}-2^{14}-1" /></a>     | $u=-2^{77}+2^{50}+2^{33}$ $u=-2^{77}-2^{59}+2^{9}$|$u=-2^{34}+2^{27}-2^{23}+2^{20}-2^{11}+1$ $u = 2^{35}-2^{32}-2^{18}+2^{8}+1$ |
 | Curve                  | $y^2=x^3-4$                      | $y^2=x^3+4$                                          | $y^2=x^3+x$                                                              |
 | Irreducible polynomial | $X^2+1$ for $\mathbb{F}_{p^2}$ | $X^6-(1+i)$ for $\mathbb{F}_{p^{12}}$              | $X^{16}-2$ for $\mathbb{F}_{p^{16}}$                                 |
 
