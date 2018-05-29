@@ -1,6 +1,8 @@
 This documet is based on paprameter proposed in http://eprint.iacr.org/2017/334
 For finding the parameter please refer to toxonomy [paper](http://theory.stanford.edu/~dfreeman/papers/taxonomy.pdf). 
 
+<a href="https://www.codecogs.com/eqnedit.php?latex=u=2^{114}&plus;2^{101}-2^{14}-1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?u=2^{114}&plus;2^{101}-2^{14}-1" title="u=2^{114}+2^{101}-2^{14}-1" /></a>
+
 # 128-bit Security Level
 |                        | BN-curve                           | BLS12                                                  | KSS16                                                                      |
 | ---------------------- | ---------------------------------- | ------------------------------------------------------ | -------------------------------------------------------------------------- |
