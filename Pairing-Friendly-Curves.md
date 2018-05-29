@@ -1,4 +1,3 @@
-# Pairing Friendly Curves  
 This documet is based on paprameter proposed in http://eprint.iacr.org/2017/334
 For finding the parameter please refer to toxonomy [paper](http://theory.stanford.edu/~dfreeman/papers/taxonomy.pdf). 
 
