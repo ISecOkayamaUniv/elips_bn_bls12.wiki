@@ -1,5 +1,6 @@
 # ELiPS: Coding Guideline
 
+[Some formating is changed while exporting from Dropbox paper. Here is the original document [Dropbox Link](https://paper.dropbox.com/doc/ELiPS-Coding-Guideline--ADsY~jMmNZ5eh3nRkJLT2d0_AQ-Z0nHnnHbSJPeNY1EE6fvY)]
 > For a piece of code, it is more important to be correct than to be fast.
 > It is more important to be maintainable than to be fast.
 > Fast code that is difficult to maintain will not usable in future.
